@@ -1,0 +1,9 @@
+#!/bin/bash
+
+if test "$1" -a "$2" ; then
+	/usr/sbin/neti -m UDP -f AUI -t 3 $1 $2
+	/usr/sbin/neti -m UDP -f AUI -t 3 $1 $2
+	/usr/sbin/neti -m UDP -f AUI -t 3 $1 $2
+else
+	echo "udping.ng [IP address] [port]"
+fi

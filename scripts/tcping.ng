@@ -1,0 +1,10 @@
+#!/bin/bash
+
+if test "$1" -a "$2" ; then
+	echo "port $2"
+	/usr/sbin/neti -m TCP -F S -f ATI -t 3 $1 $2 | awk '(/SYN-ACK/) {print "port is open"} ((/RST/)) {print "port is closed"}'
+	/usr/sbin/neti -m TCP -F S -f ATI -t 3 $1 $2 | awk '(/SYN-ACK/) {print "port is open"} ((/RST/)) {print "port is closed"}'
+	/usr/sbin/neti -m TCP -F S -f ATI -t 3 $1 $2 | awk '(/SYN-ACK/) {print "port is open"} ((/RST/)) {print "port is closed"}'
+else
+	echo "tcping.ng [IP address] [port]"
+fi

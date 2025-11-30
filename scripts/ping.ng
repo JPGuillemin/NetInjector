@@ -1,0 +1,12 @@
+#!/bin/bash
+
+if test "$1" ; then
+/usr/sbin/neti -m ICMP -y 8 -c 0 -f AI -t 3 $1
+/usr/sbin/neti -m ICMP -y 8 -c 0 -f AI -t 3 $1
+/usr/sbin/neti -m ICMP -y 8 -c 0 -f AI -t 3 $1
+
+else
+	echo "ping.ng [IP address]"
+fi
+
+

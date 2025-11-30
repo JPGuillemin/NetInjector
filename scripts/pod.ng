@@ -1,0 +1,8 @@
+#!/bin/bash
+
+if test "$1" ; then
+	/usr/sbin/neti -m ICMP -y 8 -c 0 -o 65534 -d ./data $1
+	
+else
+	echo "pod.ng [IP address]"
+fi

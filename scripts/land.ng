@@ -1,0 +1,8 @@
+#!/bin/bash
+
+if test "$1" -a "$2" ; then
+	/usr/sbin/neti -m TCP -a $1 -p $2 -F S -O $1 $2
+	
+else
+	echo "land.ng [IP address] [port]"
+fi
